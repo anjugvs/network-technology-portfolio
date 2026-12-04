@@ -79,3 +79,5 @@ The most challenging part was keeping track of which router I was typing on. I e
 ## More from this portfolio
 
 - [Lab 10: Implement Basic Connectivity — Module 12](https://anjugvs.github.io/network-technology-portfolio/lab-10-implement-basic-connectivity.html)
+
+- [Data Analysis](https://anjugvs.github.io/network-technology-portfolio/data-analysis.html)
