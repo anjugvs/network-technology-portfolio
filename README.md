@@ -74,3 +74,8 @@ The configuration on each router was saved to NVRAM with `copy running-config st
 In this lab I learned how to configure router interfaces to connect LANs, assign IPv4 addresses and subnet masks, and bring interfaces up with no shutdown. I also learned to check interface status and routing using show interfaces, show ip interface brief, and show ip route.
 
 The most challenging part was keeping track of which router I was typing on. I entered R1's settings into R2's window by mistake, and a typing error in the subnet mask kept producing a Bad mask error. I overcame these problems by slowing down, checking the router name in the prompt before typing, reading each error message carefully, and verifying my work with the show commands and pings until both routers could reach the PCs. This applies to real networks because a configuration entered on the wrong device, or with a wrong mask, can cause an outage.
+
+---
+## More from this portfolio
+
+- [Lab 10: Implement Basic Connectivity — Module 12](https://anjugvs.github.io/network-technology-portfolio/lab-10-implement-basic-connectivity.html)
